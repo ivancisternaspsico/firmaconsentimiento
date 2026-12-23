@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Firma de términos y condiciones · Iván Cisternas, psicólogo</title>
+<style>
+:root{--bg:#f4ede4;--card:#fffdf9;--ink:#2b3a42;--mute:#6b7a82;--teal:#1f4b63;--terra:#c9785a;--line:#d9d2c8;--ok:#2f6f73;--err:#b3412e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.15;margin:0}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px}
+.top img{height:34px;width:auto;display:block}
+.top span{font-size:13px;color:var(--mute)}
+.hero{padding-top:30px;padding-bottom:10px}
+.hero h1{font-size:clamp(28px,5vw,40px);color:var(--teal)}
+.hero p{margin:10px 0 0;color:var(--mute);max-width:60ch}
+.steps{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;padding:0;list-style:none;font-size:14px}
+.steps li{display:flex;align-items:center;gap:8px}
+.steps b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--terra);color:#fff;font-size:13px}
+</style>
+<header class="top"><div class="wrap"><img id="logo" alt="Iván Cisternas, psicólogo"><span>Documento para firmar en línea</span></div></header>
+<section class="hero wrap">
+  <h1>Términos y condiciones de la atención psicológica</h1>
+  <p>Antes de comenzar tu proceso, lee estos términos, completa tus datos y firma con el dedo o el mouse. Al final se creará un PDF firmado para que me lo envíes.</p>
+  <ol class="steps"><li><b>1</b>Lee</li><li><b>2</b>Completa tus datos</li><li><b>3</b>Firma</li><li><b>4</b>Envía el PDF</li></ol>
+</section>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,26px);margin:18px 0}
+.card>h2{font-size:24px;margin-bottom:4px}
+.card>p.sub{margin:0 0 14px;color:var(--mute);font-size:14px}
+.terms{max-height:58vh;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:6px 18px 14px;background:#fff;font-size:15px}
+.terms h3{font-size:18px;margin:18px 0 6px;color:var(--teal)}
+.terms h4{font:600 15px/1.3 system-ui,sans-serif;margin:14px 0 4px}
+.terms p{margin:6px 0}
+.terms ul{margin:6px 0;padding-left:22px}
+.hint{font-size:13px;color:var(--mute);margin:8px 0 0}
+</style>
+<main class="wrap">
+<section class="card" aria-labelledby="t1">
+  <h2 id="t1">1. Lee los términos</h2>
+  <p class="sub" id="tsub"></p>
+  <div class="terms" id="terms" tabindex="0"></div>
+  <p class="hint">Desliza dentro del recuadro para leer todo el documento.</p>
+</section>
+
+<style>
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+.seg label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer;background:#fff;font-size:15px}
+.seg input{accent-color:var(--teal);width:18px;height:18px;margin:0}
+.seg label:has(input:checked){border-color:var(--teal);background:#e8f0f2;font-weight:600}
+.signer{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+.signer h3{font-size:19px;color:var(--teal);margin-bottom:10px}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
+.f label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.f input{width:100%;height:46px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:#fff;font-size:16px}
+.f input[aria-invalid=true]{border-color:var(--err)}
+.err{color:var(--err);font-size:13px;min-height:18px;margin-top:2px}
+.pad{margin-top:10px}
+.pad .box{position:relative;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;border:1.5px dashed #b9ad9c;border-radius:12px;background:#fff;height:190px;touch-action:none}
+.pad canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:12px;cursor:crosshair}
+.pad .line{position:absolute;left:24px;right:24px;bottom:42px;border-top:1px solid var(--line);pointer-events:none}
+.pad .ph{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:13px;color:var(--mute);pointer-events:none}
+.pad .bar{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.btn2{border:1px solid var(--line);background:#fff;border-radius:10px;min-height:40px;padding:0 14px;font-size:14px;cursor:pointer}
+</style>
+<section class="card" aria-labelledby="t2">
+  <h2 id="t2">2. Tus datos y tu firma</h2>
+  <p class="sub">¿Quién firma este documento?</p>
+  <div class="seg" role="radiogroup" aria-label="Tipo de atención">
+    <label><input type="radio" name="tipo" value="ind" checked> Atención individual</label>
+    <label><input type="radio" name="tipo" value="par"> Atención de pareja</label>
+    <label><input type="radio" name="tipo" value="men"> Menor de 18 años</label>
+  </div>
+  <div id="signers"></div>
+</section>
+
+<style>
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 0;font-size:15px;cursor:pointer}
+.chk input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--teal);flex:none}
+.grab{background:#f8f4ee;border-radius:10px;padding:14px 16px;margin-top:6px}
+.grab p{margin:0 0 8px;font-size:14px;color:var(--mute)}
+.grab .seg{margin:0}
+</style>
+<section class="card" aria-labelledby="t3">
+  <h2 id="t3">3. Autorizaciones</h2>
+  <div class="grab">
+    <strong>Grabación de audio de las sesiones</strong>
+    <p>La grabación es solo para el registro clínico, de uso exclusivo del profesional, se guarda de forma segura y nunca se comparte. Puedes retirar esta autorización cuando quieras, y decir que no no afecta en nada tu atención.</p>
+    <div class="seg" role="radiogroup" aria-label="Grabación de audio">
+      <label><input type="radio" name="grab" value="si"> Sí, autorizo</label>
+      <label><input type="radio" name="grab" value="no"> No autorizo</label>
+    </div>
+    <div class="err" id="e_grab"></div>
+  </div>
+  <label class="chk"><input type="checkbox" id="acepto"><span id="declara"></span></label>
+  <div class="err" id="e_acepto"></div>
+</section>
+
+<style>
+.go{display:block;width:100%;border:0;border-radius:12px;background:var(--teal);color:#fff;min-height:56px;font-size:17px;font-weight:600;cursor:pointer}
+.go:disabled{opacity:.6}
+.priv{font-size:13px;color:var(--mute);text-align:center;margin:10px 0 0}
+.done{display:none;text-align:center}
+.done.on{display:block}
+.done h2{color:var(--ok);font-size:26px}
+.done p{margin:8px auto 16px;max-width:52ch}
+.done .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.done .acts button{min-height:50px;padding:0 22px;border-radius:12px;font-size:16px;font-weight:600;cursor:pointer}
+.b1{background:var(--teal);color:#fff;border:0}
+.b2{background:#fff;color:var(--teal);border:1.5px solid var(--teal)}
+footer{padding:26px 0 40px;font-size:13px;color:var(--mute);text-align:center}
+</style>
+<section class="card" aria-labelledby="t4">
+  <h2 id="t4">4. Firmar y enviar</h2>
+  <div id="form-end">
+    <div class="err" id="e_all" role="alert"></div>
+    <button class="go" id="go">Firmar y crear PDF</button>
+    <p class="priv">Esta página no envía ni guarda tus datos en ninguna parte: el PDF se crea en tu propio dispositivo.</p>
+  </div>
+  <div class="done" id="done" aria-live="polite">
+    <h2>¡Listo, documento firmado!</h2>
+    <p>Ahora envíame el PDF por WhatsApp o correo. Si el botón «Enviar» no aparece en tu equipo, usa «Descargar PDF» y adjúntalo desde tus archivos.</p>
+    <div class="acts"><button class="b1" id="share" hidden>Enviar PDF</button><button class="b2" id="dl">Descargar PDF</button></div>
+    <p class="hint"><button class="btn2" id="again">Volver a firmar</button></p>
+  </div>
+</section>
+</main>
+<footer>Iván Cisternas · Psicólogo · Atención online<br>En una emergencia: Línea de prevención del suicidio *4141 · Salud Responde 600 360 7777 · SAMU 131</footer>
+
+<script src="terminos.js"></script>
+<script src="logo.js"></script>
+<script src="jspdf.umd.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const T=window.TERMINOS;
+$("logo").src=window.LOGO;
+$("tsub").textContent=T.sub;
+
+// ---- términos en pantalla
+const last=T.bloques[T.bloques.length-1];
+const DECL=last.p||"Declaro haber leído, comprendido y aceptado los presentes términos y condiciones.";
+$("declara").textContent=DECL;
+$("terms").innerHTML=T.bloques.map(b=>b.h2?`<h3>${esc(b.h2)}</h3>`:b.h3?`<h4>${esc(b.h3)}</h4>`:b.li?`<ul>${b.li.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p>${esc(b.p)}</p>`).join("");
+
+// ---- firmantes
+const ROLES={ind:[["c","Consultante"]],par:[["c1","Integrante 1"],["c2","Integrante 2"]],men:[["c","Consultante (adolescente)"],["a","Madre, padre o adulto responsable"]]};
+let pads={};
+function renderSigners(){
+  const tipo=document.querySelector('input[name=tipo]:checked').value;
+  const prev={};for(const k in pads)prev[k]={n:$("n_"+k)?.value,r:$("r_"+k)?.value};
+  $("signers").innerHTML=ROLES[tipo].map(([k,l])=>`
+  <div class="signer"><h3>${l}</h3>
+    <div class="row">
+      <div class="f"><label for="n_${k}">Nombre completo</label><input id="n_${k}" autocomplete="name" autocapitalize="words"><div class="err" id="en_${k}"></div></div>
+      <div class="f"><label for="r_${k}">RUT</label><input id="r_${k}" inputmode="text" placeholder="12.345.678-9" autocomplete="off"><div class="err" id="er_${k}"></div></div>
+    </div>
+    <div class="pad"><div class="f"><label>Firma</label></div>
+      <div class="box"><div class="line"></div><div class="ph" id="ph_${k}">Firma aquí con tu dedo o el mouse</div><canvas id="s_${k}" aria-label="Recuadro para firmar: ${l}"></canvas></div>
+      <div class="bar"><div class="err" id="es_${k}"></div><button class="btn2" type="button" data-clear="${k}">Borrar firma</button></div>
+    </div>
+  </div>`).join("");
+  pads={};
+  for(const [k] of ROLES[tipo]){pads[k]=makePad($("s_"+k),$("ph_"+k));if(prev[k]){$("n_"+k).value=prev[k].n||"";$("r_"+k).value=prev[k].r||""}}
+  document.querySelectorAll("[id^=r_]").forEach(i=>i.addEventListener("blur",()=>{i.value=fmtRut(i.value)}));
+}
+function makePad(cv,ph){
+  const ctx=cv.getContext("2d");let strokes=[],cur=null;
+  function size(){const r=cv.getBoundingClientRect(),d=window.devicePixelRatio||1;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);ctx.setTransform(d,0,0,d,0,0);draw()}
+  function draw(){const r=cv.getBoundingClientRect();ctx.clearRect(0,0,r.width,r.height);ctx.strokeStyle="#1b2a33";ctx.fillStyle="#1b2a33";ctx.lineCap=ctx.lineJoin="round";ctx.lineWidth=2.4;
+    for(const s of strokes){const p=s.map(q=>[q[0]*r.width,q[1]*r.height]);if(p.length===1){ctx.beginPath();ctx.arc(p[0][0],p[0][1],1.3,0,7);ctx.fill();continue}
+      ctx.beginPath();ctx.moveTo(p[0][0],p[0][1]);for(let i=1;i<p.length-1;i++){ctx.quadraticCurveTo(p[i][0],p[i][1],(p[i][0]+p[i+1][0])/2,(p[i][1]+p[i+1][1])/2)}ctx.lineTo(p[p.length-1][0],p[p.length-1][1]);ctx.stroke()}
+    ph.style.display=strokes.length?"none":""}
+  const pt=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]};
+  cv.addEventListener("pointerdown",e=>{e.preventDefault();cv.setPointerCapture(e.pointerId);cur=[pt(e)];strokes.push(cur);draw()});
+  cv.addEventListener("pointermove",e=>{if(!cur)return;e.preventDefault();cur.push(pt(e));draw()});
+  const end=()=>{cur=null};cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);
+  new ResizeObserver(size).observe(cv);
+  return{clear(){strokes=[];draw()},empty(){return strokes.reduce((a,s)=>a+s.length,0)<6},
+    png(){const r=cv.getBoundingClientRect(),S=900/r.width;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+      for(const s of strokes)for(const q of s){const X=q[0]*r.width,Y=q[1]*r.height;x0=Math.min(x0,X);y0=Math.min(y0,Y);x1=Math.max(x1,X);y1=Math.max(y1,Y)}
+      const pad=10;x0-=pad;y0-=pad;x1+=pad;y1+=pad;const w=Math.max(x1-x0,60),h=Math.max(y1-y0,30);
+      const c=document.createElement("canvas");c.width=Math.round(w*S);c.height=Math.round(h*S);const x=c.getContext("2d");x.scale(S,S);x.translate(-x0,-y0);
+      x.strokeStyle="#1b2a33";x.fillStyle="#1b2a33";x.lineCap=x.lineJoin="round";x.lineWidth=2.6;
+      for(const s of strokes){const p=s.map(q=>[q[0]*r.width,q[1]*r.height]);if(p.length===1){x.beginPath();x.arc(p[0][0],p[0][1],1.4,0,7);x.fill();continue}x.beginPath();x.moveTo(p[0][0],p[0][1]);for(let i=1;i<p.length-1;i++)x.quadraticCurveTo(p[i][0],p[i][1],(p[i][0]+p[i+1][0])/2,(p[i][1]+p[i+1][1])/2);x.lineTo(p[p.length-1][0],p[p.length-1][1]);x.stroke()}
+      return{data:c.toDataURL("image/png"),ratio:h/w}}};
+}
+document.addEventListener("click",e=>{const k=e.target.closest("[data-clear]")?.dataset.clear;if(k)pads[k].clear()});
+document.querySelectorAll("input[name=tipo]").forEach(r=>r.addEventListener("change",renderSigners));
+
+// ---- RUT
+function cleanRut(v){return String(v).toUpperCase().replace(/[^0-9K]/g,"")}
+function fmtRut(v){const c=cleanRut(v);if(c.length<2)return v.trim();const b=c.slice(0,-1),d=c.slice(-1);return b.replace(/\B(?=(\d{3})+(?!\d))/g,".")+"-"+d}
+function rutOk(v){const c=cleanRut(v);if(c.length<8||c.length>9)return false;const b=c.slice(0,-1),d=c.slice(-1);if(!/^\d+$/.test(b))return false;let s=0,m=2;for(let i=b.length-1;i>=0;i--){s+=+b[i]*m;m=m===7?2:m+1}const r=11-s%11;const dv=r===11?"0":r===10?"K":String(r);return dv===d}
+
+// ---- validar
+function validate(){
+  let ok=true;const set=(id,msg)=>{$(id).textContent=msg||"";if(msg)ok=false};
+  const tipo=document.querySelector('input[name=tipo]:checked').value;const out=[];
+  for(const [k,l] of ROLES[tipo]){
+    const n=$("n_"+k).value.trim(),r=$("r_"+k).value.trim();
+    set("en_"+k,n.split(/\s+/).length<2?"Escribe tu nombre y apellido.":"");$("n_"+k).setAttribute("aria-invalid",n.split(/\s+/).length<2);
+    set("er_"+k,!rutOk(r)?"Revisa el RUT (con guion y dígito verificador).":"");$("r_"+k).setAttribute("aria-invalid",!rutOk(r));
+    set("es_"+k,pads[k].empty()?"Falta la firma.":"");
+    out.push({rol:l,nombre:n,rut:fmtRut(r),firma:pads[k].empty()?null:pads[k].png()});
+  }
+  const g=document.querySelector('input[name=grab]:checked');set("e_grab",g?"":"Elige una opción.");
+  set("e_acepto",$("acepto").checked?"":"Debes marcar esta casilla para firmar.");
+  $("e_all").textContent=ok?"":"Faltan algunos datos: revisa los mensajes en rojo.";
+  return ok?{tipo,firmantes:out,grab:g.value}:null;
+}
+
+// ---- PDF
+const fecha=d=>d.toLocaleDateString("es-CL",{day:"2-digit",month:"2-digit",year:"numeric"});
+const hora=d=>d.toLocaleTimeString("es-CL",{hour:"2-digit",minute:"2-digit",hour12:false});
+function makePdf(v){
+  const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:"mm",format:"letter"});
+  const W=215.9,H=279.4,M=20,CW=W-2*M;let y=M;const now=new Date();
+  const ink=[43,58,66],teal=[31,75,99],grey=[107,122,130];
+  const need=h=>{if(y+h>H-22){doc.addPage();y=M}};
+  const text=(s,size,style,color,gap)=>{doc.setFont("helvetica",style||"normal");doc.setFontSize(size);doc.setTextColor(...(color||ink));
+    const lines=doc.splitTextToSize(s,CW-(gap||0));const lh=size*0.42;for(const l of lines){need(lh);doc.text(l,M+(gap||0),y+lh*0.8);y+=lh}};
+  const lr=97/700;doc.addImage(window.LOGO,"PNG",W-M-60,y,60,60*lr);
+  y+=60*lr+8;
+  text("TÉRMINOS Y CONDICIONES DE LA ATENCIÓN PSICOLÓGICA",14,"bold",teal);text("(Modalidad online)",10,"normal",grey);y+=4;
+  for(const b of T.bloques){
+    if(b.h2){y+=3;need(12);text(b.h2,11.5,"bold",teal);y+=1}
+    else if(b.h3){y+=1.5;need(10);text(b.h3,10.5,"bold")}
+    else if(b.li){for(const x of b.li){need(5);doc.setFontSize(10);doc.setTextColor(...ink);doc.text("•",M+2,y+3.4);text(x,10,"normal",ink,7)}y+=1.5}
+    else{text(b.p,10);y+=1.8}
+  }
+  // aceptación
+  y+=4;need(60);doc.setDrawColor(201,120,90);doc.setLineWidth(.6);doc.line(M,y,W-M,y);y+=6;
+  text("ACEPTACIÓN Y FIRMA",12,"bold",teal);y+=1;
+  text("[X] "+DECL,10);y+=1;
+  text("Grabación de audio de las sesiones: "+(v.grab==="si"?"SÍ AUTORIZA":"NO AUTORIZA")+". La grabación es de uso clínico exclusivo del profesional y la autorización puede retirarse en cualquier momento.",10);y+=2;
+  text("Tipo de atención: "+({ind:"Individual",par:"Pareja",men:"Adolescente (menor de 18 años) con adulto responsable"})[v.tipo],10);y+=5;
+  for(const f of v.firmantes){
+    let sw=60,sh=sw*f.firma.ratio;if(sh>28){sh=28;sw=sh/f.firma.ratio}need(sh+28);
+    text(f.rol.toUpperCase(),9.5,"bold",grey);y+=1;
+    doc.addImage(f.firma.data,"PNG",M,y,sw,sh);y+=sh;
+    doc.setDrawColor(...grey);doc.setLineWidth(.3);doc.line(M,y,M+80,y);y+=4.5;
+    text("Nombre: "+f.nombre,10);text("RUT: "+f.rut,10);text("Fecha: "+fecha(now)+" · "+hora(now)+" hrs.",10);y+=6;
+  }
+  need(20);text("PROFESIONAL",9.5,"bold",grey);text("Iván Cisternas, Psicólogo",10);y+=3;
+  text("Documento firmado electrónicamente por el/la consultante el "+fecha(now)+" a las "+hora(now)+" hrs., mediante firma manuscrita digitalizada en el formulario en línea de Iván Cisternas, Psicólogo.",8.5,"italic",grey);
+  const n=doc.getNumberOfPages();
+  for(let i=1;i<=n;i++){doc.setPage(i);doc.setFont("helvetica","normal");doc.setFontSize(8);doc.setTextColor(...grey);doc.setDrawColor(217,210,200);doc.setLineWidth(.2);doc.line(M,H-14,W-M,H-14);
+    doc.text("Términos y condiciones · Iván Cisternas, Psicólogo",M,H-9.5);doc.text("Página "+i+" de "+n,W-M,H-9.5,{align:"right"})}
+  const who=(v.firmantes[0].nombre||"consultante").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Za-z0-9]+/g,"_").replace(/^_|_$/g,"");
+  const d=now;const ymd=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  return{blob:doc.output("blob"),name:`Terminos_firmados_${who}_${ymd}.pdf`};
+}
+
+let file=null;
+$("go").addEventListener("click",()=>{
+  const v=validate();if(!v){const e=document.querySelector(".err:not(:empty)");e?.scrollIntoView({behavior:"smooth",block:"center"});return}
+  $("go").disabled=true;$("go").textContent="Creando PDF…";
+  try{file=makePdf(v)}catch(err){$("e_all").textContent="No se pudo crear el PDF en este navegador. Prueba con otro (Chrome o Safari).";$("go").disabled=false;$("go").textContent="Firmar y crear PDF";return}
+  $("form-end").style.display="none";$("done").classList.add("on");
+  try{const f=new File([file.blob],file.name,{type:"application/pdf"});if(navigator.canShare&&navigator.canShare({files:[f]}))$("share").hidden=false}catch(e){}
+  $("done").scrollIntoView({behavior:"smooth",block:"center"});
+});
+$("share").addEventListener("click",async()=>{try{await navigator.share({files:[new File([file.blob],file.name,{type:"application/pdf"})],title:"Términos firmados"})}catch(e){}});
+$("dl").addEventListener("click",()=>{const u=URL.createObjectURL(file.blob);const a=document.createElement("a");a.href=u;a.download=file.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)});
+$("again").addEventListener("click",()=>{$("done").classList.remove("on");$("form-end").style.display="";$("go").disabled=false;$("go").textContent="Firmar y crear PDF"});
+renderSigners();
+}
+</script>
+</body>
+</html>
